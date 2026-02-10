@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" th:replace="~{base::parent(~{:: #content})}">
+<head>
+<meta charset="ISO-8859-1">
+<title>profile page...</title>
+</head>
+<body>
+    <div id="content">
+		<div th:if="${loggedInUser}">
+			<div class="top-0 left-0" th:replace="~{user/sidebar ::sidebar}">
+				
+			</div>
+			<div  class="sm:pl-64 pt-20" style="height: 1000px;">
+				<div class="flex justify-center flex-col items-center">
+				   <h1 class="text-5xl"> 
+					   Welcome to page content 
+					   
+				   </h1>
+				</div>
+			</div>
+		</div>
+	</div>
+    
+    </body>
+</html>
