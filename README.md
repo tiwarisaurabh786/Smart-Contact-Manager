@@ -1,12 +1,22 @@
+<!-- ===================================================== -->
+<!-- ============ SMART CONTACT MANAGER ================== -->
+<!-- ===== PROFESSIONAL FULL STACK JAVA PROJECT ========= -->
+<!-- ===================================================== -->
+
 <div align="center">
 
-# 📇 Smart Contact Manager  
-### Secure Contact Management System | Full-Stack Java Application
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:141E30,50:243B55,100:141E30&text=Smart%20Contact%20Manager&fontSize=52&fontColor=ffffff&desc=Secure%20Contact%20Management%20System%20%7C%20Full-Stack%20Java&descAlignY=70&animation=twinkling" />
+
+<br/>
+
+### 📇 Secure Contact Management System | Full-Stack Java Application
 
 A production-ready **contact management system** with authentication, role-based access, cloud image storage, and a clean dashboard UI.
 
 🔗 **GitHub Repository**  
 👉 https://github.com/tiwarisaurabh786/Smart-Contact-Manager  
+
+<br/>
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot)
@@ -14,6 +24,12 @@ A production-ready **contact management system** with authentication, role-based
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
 ![Security](https://img.shields.io/badge/Spring%20Security-success?style=for-the-badge)
 
+</div>
+
+---
+
+<div align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="520"/>
 </div>
 
 ---
